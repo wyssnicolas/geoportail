@@ -1,6 +1,6 @@
 {
   "titre": "Géoportail d'Oron",
-  "auteur": "NBicolas Wyss",
+  "auteur": "Nicolas Wyss",
   "couleur_limite": "#d81b60",
   "couleur_points": "#1565c0",
   "couches_wmts": []
